@@ -1,0 +1,22 @@
+[package]
+name = "engine0"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+async-openai = "0.29.1"
+graph-flow = { version = "0.2.3", features = ["rig"] }
+mcp-core = "0.1.50"
+qdrant-client = "1.15.0"
+reqwest = "0.12.23"
+rig-core = { version = "0.18.2", features = ["rmcp"] }
+rmcp = { version = "0.5.0", features = ["auth", "client", "server-side-http", "transport-streamable-http-client"] }
+serde = "1.0.219"
+serde_json = "1.0.143"
+thiserror = "2.0.16"
+tokio = { version = "1.47.1", features = ["full", "macros", "rt-multi-thread"] }
+tracing = "0.1.41"
+tracing-subscriber = "0.3.19"
+turso = "0.1.4"
+uuid = { version = "1.18.0", features = ["v4"] }
